@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/navigatereact/static/css/main.db7d7c87.css",
+    "main.js": "/navigatereact/static/js/main.5dc90ccc.js",
+    "static/js/453.42f19c68.chunk.js": "/navigatereact/static/js/453.42f19c68.chunk.js",
+    "index.html": "/navigatereact/index.html",
+    "main.db7d7c87.css.map": "/navigatereact/static/css/main.db7d7c87.css.map",
+    "main.5dc90ccc.js.map": "/navigatereact/static/js/main.5dc90ccc.js.map",
+    "453.42f19c68.chunk.js.map": "/navigatereact/static/js/453.42f19c68.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.db7d7c87.css",
+    "static/js/main.5dc90ccc.js"
+  ]
+}
